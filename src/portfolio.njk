@@ -1,0 +1,11 @@
+---
+layout: base.njk
+title: Portfolio
+permalink: /portfolio/
+---
+{% set kicker = "Portfolio" %}{% set heading = "My Portfolio" %}{% set lead = "Research I have written, events I took part in, design work and writing." %}
+{% include "hero.njk" %}
+<section class="section"><div class="wrap">
+{% set showGallery = true %}
+<div class="grid" style="--min:320px">{% for p in projects %}{% include "project-card.njk" %}{% endfor %}</div>
+</div></section>

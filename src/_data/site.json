@@ -1,0 +1,51 @@
+{
+  "name": "Mohamed Momin",
+  "fullName": "Mohamed Momin Mohamed",
+  "tagline": "Banker · Researcher · Trainer",
+  "intro": "Somali banker, researcher and trainer who explains finance, research and digital skills in a language people understand.",
+  "motto": "Knowledge becomes real when it is used, and shared in a language people understand.",
+  "location": "Mogadishu, Somalia",
+  "url": "",
+  "email": "mmominmoha@gmail.com",
+  "phone": "252-616-991932",
+  "whatsapp": "252616991932",
+  "youtube": "https://www.youtube.com/@mmominmoha",
+  "substack": "https://mmominmoha.substack.com",
+  "substackArchive": "https://mmominmoha.substack.com/archive",
+  "social": "@mmominmoha",
+  "formAction": "",
+  "handle": "@Mmominmoha",
+  "socials": [
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@mmominmoha",
+      "icon": "youtube"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/mmominmoha252/",
+      "icon": "instagram"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/mohamed-momin-mohamed-9b4655181/",
+      "icon": "linkedin"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@mmominmoha",
+      "icon": "tiktok"
+    },
+    {
+      "name": "X",
+      "url": "https://x.com/mmominmoha",
+      "icon": "x"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/mmominmoha",
+      "icon": "facebook"
+    }
+  ],
+  "signupUrl": "https://script.google.com/macros/s/AKfycbyZQjjn2n5zQOuavZUFBGMuOEa-nVZ-oAqrME6OKzm3F7tEI9FDqsgMyBfjtB_-riKI/exec"
+}

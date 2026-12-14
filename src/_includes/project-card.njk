@@ -1,0 +1,10 @@
+<div class="card">
+{% if p.image %}<img class="thumb thumb-32" src="{{ p.image }}" alt="{{ p.title }}" loading="lazy">{% else %}<div class="thumb thumb-32 cover-text">{{ p.cover }}</div>{% endif %}
+<div class="body">
+<span class="tag">{{ p.tag }}</span>
+<h3>{{ p.title }}</h3>
+<p>{{ p.text }}</p>
+{% if p.gallery and showGallery %}<details><summary>More photos ({{ p.gallery.length }})</summary><div class="gallery">{% for g in p.gallery %}<img src="{{ g }}" alt="{{ p.title }}, photo {{ loop.index + 1 }}" loading="lazy">{% endfor %}</div></details>{% endif %}
+{% if p.link %}<a class="go" href="{{ p.link }}">{{ p.linkText }} →</a>{% endif %}
+</div>
+</div>

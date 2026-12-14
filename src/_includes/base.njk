@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title %}{{ title }} | {% endif %}{{ site.name }}</title>
+<meta name="description" content="{{ description or site.intro }}">
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/images/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand brand-a" href="/" aria-label="{{ site.name }}, home">
+<img src="/images/mark.svg" alt="" width="48" height="48">
+<span><span class="brand-name">{{ site.name }}</span><span class="brand-tag">Banker<i> · </i>Researcher<i> · </i>Trainer</span></span>
+</a>
+<nav class="nav" aria-label="Main">
+{%- set navItems = [["Home","/"],["About","/about/"],["Portfolio","/portfolio/"],["Blog","/blog/"],["Learn","/learn/"],["Contact","/contact/"]] %}
+{%- for item in navItems %}
+<a href="{{ item[1] }}"{% if (item[1] == "/" and page.url == "/") or (item[1] != "/" and page.url.startsWith(item[1])) %} aria-current="page"{% endif %}>{{ item[0] }}</a>
+{%- endfor %}
+</nav>
+</div>
+</header>
+<main id="main">
+{{ content | safe }}
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<div><strong>{{ site.name }}</strong>{{ site.tagline }} · {{ site.location }}</div>
+<div class="socials">
+<p class="handle">{{ site.handle }}</p>
+<div class="icons">
+{%- for s in site.socials %}
+<a class="social" href="{{ s.url }}" aria-label="{{ s.name }}" title="{{ s.name }}">{% set icon = s.icon %}{% include "icon.njk" %}</a>
+{%- endfor %}
+</div>
+</div>
+</div>
+</footer>
+</body>
+</html>

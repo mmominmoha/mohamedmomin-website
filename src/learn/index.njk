@@ -1,0 +1,18 @@
+---
+layout: base.njk
+title: Learn
+permalink: /learn/
+---
+{% set kicker = "Learn · Free" %}{% set heading = "Free courses" %}{% set lead = "Learn Excel, research, thesis writing and finance, in Somali and English. Every lesson is free." %}
+{% include "hero.njk" %}
+<section class="section"><div class="wrap">
+{% set full = true %}
+<div class="grid" style="--min:260px">{% for c in courses %}{% include "course-card.njk" %}{% endfor %}</div>
+</div></section>
+<section class="section" style="padding-top:0"><div class="wrap">
+<div class="steps grid" style="--min:260px">
+<div class="step"><span class="n">1</span><span><strong>Pick a course</strong>Choose a topic. Everything is free, no account needed.</span></div>
+<div class="step"><span class="n">2</span><span><strong>Watch and practise</strong>Watch each short video, read the notes and use the practice file.</span></div>
+<div class="step"><span class="n">3</span><span><strong>Go step by step</strong>Lessons are in order, so you always know what comes next.</span></div>
+</div>
+</div></section>

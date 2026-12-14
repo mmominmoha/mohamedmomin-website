@@ -1,0 +1,28 @@
+---
+layout: base.njk
+pagination:
+  data: courses
+  size: 1
+  alias: c
+permalink: "/learn/{{ c.slug }}/"
+eleventyComputed:
+  title: "{{ c.title }}"
+  description: "{{ c.summary }}"
+---
+<section class="hero"><div class="wrap">
+<p class="crumb"><a href="/learn/">Learn</a> / {{ c.title }}</p>
+<h1>{{ c.title }}</h1>
+<p class="lead">{{ c.summary }}</p>
+<div class="pills"><span>Free</span><span>{{ c.language }}</span><span>{{ c.level }}</span><span>{{ c.lessons.length }} lessons</span></div>
+</div></section>
+<section class="section"><div class="wrap">
+<div class="btns" style="margin-bottom:28px">
+<a class="btn btn-navy" href="/learn/{{ c.slug }}/1/">Start lesson 1</a>
+</div>
+<div class="card"><div class="side-head"><p>All lessons</p></div>
+<ol class="lesson-list">{% for l in c.lessons %}<li><a data-key="{{ c.slug }}/{{ loop.index }}" href="/learn/{{ c.slug }}/{{ loop.index }}/"><span class="num">{{ loop.index }}</span>{{ l.title }}</a></li>{% endfor %}</ol>
+</div>
+</div></section>
+
+{% include "signup.njk" %}
+<script src="/js/learn.js"></script>

@@ -1,0 +1,47 @@
+---
+layout: base.njk
+pagination:
+  data: allLessons
+  size: 1
+  alias: l
+permalink: "/learn/{{ l.course.slug }}/{{ l.number }}/"
+eleventyComputed:
+  title: "{{ l.title }} | {{ l.course.title }}"
+---
+{% set c = l.course %}
+<section class="hero"><div class="wrap" style="padding-top:36px;padding-bottom:40px">
+<p class="crumb"><a href="/learn/">Learn</a> / <a href="/learn/{{ c.slug }}/">{{ c.title }}</a></p>
+<h1 style="font-size:clamp(28px,4vw,40px)">{{ c.title }}</h1>
+<div class="pills"><span>Free</span><span>{{ c.language }}</span><span>Video {{ l.number }} of {{ c.lessons.length }}</span></div>
+</div></section>
+<section class="section"><div class="wrap course-layout">
+<aside class="card">
+<div class="side-head"><p>Course lessons</p></div>
+<ol class="lesson-list">{% for x in c.lessons %}<li><a data-key="{{ c.slug }}/{{ loop.index }}" href="/learn/{{ c.slug }}/{{ loop.index }}/"{% if loop.index == l.number %} aria-current="page"{% endif %}><span class="num">{{ loop.index }}</span>{{ x.title }}</a></li>{% endfor %}</ol>
+</aside>
+<div class="main">
+<div class="video" id="lesson-video" data-yt="{{ l.youtube }}" data-key="{{ c.slug }}/{{ l.number }}">
+<div id="yt-player"></div>
+<div class="video-end" hidden>
+<p class="done-mark">✓ Lesson {{ l.number }} done</p>
+{% if l.next %}<p class="up-next">Up next: {{ c.lessons[l.next - 1].title }}</p>
+<div class="btns"><a class="btn btn-amber" href="/learn/{{ c.slug }}/{{ l.next }}/">Next lesson →</a><button class="btn btn-ghost" type="button" data-replay>Watch again</button></div>
+{% else %}<p class="up-next">You finished the course. Well done!</p>
+<div class="btns"><a class="btn btn-amber" href="/learn/">See other courses</a><button class="btn btn-ghost" type="button" data-replay>Watch again</button></div>{% endif %}
+</div>
+</div>
+<p class="eyebrow" style="margin-top:24px">{{ c.title }}</p>
+<h2 class="lesson-title">{{ l.title }}</h2>
+{% if l.notes %}<div class="prose">{{ l.notes | safe }}</div>{% endif %}
+<div class="resources">
+{% if l.practiceFile %}<a class="resource" href="/files/{{ l.practiceFile }}" download><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg><span><strong>Download practice file</strong><small>{{ l.practiceFile }}</small></span></a>{% endif %}
+</div>
+<div class="pager">
+{% if l.prev %}<a class="btn btn-line" href="/learn/{{ c.slug }}/{{ l.prev }}/">← Previous lesson</a>{% else %}<span></span>{% endif %}
+{% if l.next %}<a class="btn btn-navy" href="/learn/{{ c.slug }}/{{ l.next }}/">Next lesson →</a>{% else %}<a class="btn btn-navy" href="/learn/">Course done! See other courses</a>{% endif %}
+</div>
+</div>
+</div></section>
+
+{% include "signup.njk" %}
+<script src="/js/learn.js"></script>

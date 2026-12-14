@@ -1,0 +1,33 @@
+---
+layout: base.njk
+---
+<section class="hero home-hero"><div class="wrap">
+<div class="text">
+<p class="kicker">{{ site.tagline }}</p>
+<h1>{{ site.name }}</h1>
+<p class="lead">{{ site.intro }}</p>
+<div class="btns"><a class="btn btn-amber" href="/learn/">Start learning for free</a><a class="btn btn-ghost" href="/blog/">Read the blog</a></div>
+</div>
+<div class="photo"><img src="/images/me_2.jpg" alt="{{ site.name }}" width="768" height="1020"></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">Learn · Free</p><h2>Free courses in Somali and English</h2></div><a class="more" href="/learn/">See all courses →</a></div>
+<div class="grid" style="--min:240px">{% for c in courses %}{% include "course-card.njk" %}{% endfor %}</div>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">Blog</p><h2>Latest writing</h2></div><a class="more" href="/blog/">All posts →</a></div>
+<div class="grid" style="--min:300px">
+{% for p in posts | slice(0, 3) %}
+<a class="card" href="{{ p.url }}"><div class="body"><span class="tag" style="color:var(--muted)">{{ p.language }}{% if p.date %} · {{ p.date }}{% endif %}</span><h3 style="font-size:20px;line-height:1.35">{{ p.title }}</h3><span class="go">Read on Substack →</span></div></a>
+{% endfor %}
+</div>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">Portfolio</p><h2>Portfolio highlights</h2></div><a class="more" href="/portfolio/">See full portfolio →</a></div>
+<div class="grid" style="--min:300px">{% for p in projects %}{% if p.featured %}{% include "project-card.njk" %}{% endif %}{% endfor %}</div>
+</div></section>
+
+<section class="motto"><p>"{{ site.motto }}"</p></section>

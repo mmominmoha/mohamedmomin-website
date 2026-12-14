@@ -1,0 +1,28 @@
+---
+layout: base.njk
+title: Contact
+permalink: /contact/
+---
+{% set kicker = "Contact" %}{% set heading = "Let's talk" %}{% set lead = "For training, research, speaking or advice, send a message and I will reply soon." %}
+{% include "hero.njk" %}
+<section class="section"><div class="wrap with-aside">
+<div class="main">
+<form class="form" action="{{ site.formAction or ('mailto:' + site.email) }}" method="post"{% if not site.formAction %} enctype="text/plain"{% endif %}>
+<label>Your name<input type="text" name="name" autocomplete="name" required></label>
+<label>Your email<input type="email" name="email" autocomplete="email" required></label>
+<label>What is it about?<select name="topic"><option>Training</option><option>Research</option><option>Speaking</option><option>Something else</option></select></label>
+<label>Message<textarea name="message" rows="6" required></textarea></label>
+<button class="btn btn-amber" type="submit" style="align-self:flex-start;border:0">Send message</button>
+</form>
+</div>
+<aside>
+<img class="rounded" src="/images/me_3.jpg" alt="{{ site.name }}" style="aspect-ratio:1/1;object-position:center top;margin-bottom:8px">
+<div class="ways">
+<div><p class="k">Email</p><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
+<div><p class="k">Phone / WhatsApp</p><a href="https://wa.me/{{ site.whatsapp }}">{{ site.phone }}</a></div>
+<div><p class="k">YouTube</p><a href="{{ site.youtube }}">youtube.com/{{ site.social }}</a></div>
+<div><p class="k">Substack</p><a href="{{ site.substack }}">mmominmoha.substack.com</a></div>
+</div>
+<p style="color:var(--muted);margin-top:16px">{{ site.location }}</p>
+</aside>
+</div></section>

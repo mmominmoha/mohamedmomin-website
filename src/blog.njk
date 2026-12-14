@@ -1,0 +1,35 @@
+---
+layout: base.njk
+title: Blog
+permalink: /blog/
+---
+{% set kicker = "Blog" %}{% set heading = "Writing" %}{% set lead = "Articles in English and Somali about banking, finance, learning and life. New posts are written on Substack." %}
+{% include "hero.njk" %}
+<section class="section"><div class="wrap with-aside">
+<div class="main">
+<div class="chips" role="group" aria-label="Filter by language">
+<button class="chip" type="button" aria-pressed="true" data-lang="">All posts</button>
+{% for l in posts | langs %}<button class="chip" type="button" aria-pressed="false" data-lang="{{ l }}">{{ l }}</button>{% endfor %}
+</div>
+<div class="stack" id="posts">
+{% for p in posts %}
+<a class="card post" href="{{ p.url }}" data-lang="{{ p.language }}"><span class="t"><span class="meta">{{ p.language }}{% if p.date %} · {{ p.date }}{% endif %}</span><span class="title">{{ p.title }}</span></span><span class="go" style="margin:0">Read on Substack →</span></a>
+{% endfor %}
+</div>
+<p style="margin-top:24px"><a class="more" href="{{ site.substackArchive }}">See every post on Substack →</a></p>
+</div>
+<aside class="aside-amber">
+<h2>Get new posts by email</h2>
+<p style="margin:0 0 20px">Subscribe for free on Substack and every new article comes to your inbox.</p>
+<a class="btn btn-navy" href="{{ site.substack }}/subscribe">Subscribe on Substack</a>
+</aside>
+</div></section>
+<script>
+document.querySelectorAll('.chip').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('.chip').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    var l = b.dataset.lang;
+    document.querySelectorAll('#posts [data-lang]').forEach(function (p) { p.hidden = l && p.dataset.lang !== l; });
+  });
+});
+</script>

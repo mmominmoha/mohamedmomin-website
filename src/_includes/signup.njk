@@ -1,0 +1,16 @@
+<dialog id="signup" class="signup" data-url="{{ site.signupUrl }}" data-course="{{ c.title }}" aria-labelledby="signup-title">
+<form method="dialog" id="signup-form">
+<img src="/images/mark.svg" alt="" width="56" height="56" style="margin-bottom:12px">
+<h2 id="signup-title">Join the free course</h2>
+<p class="muted">Tell us who you are so we can follow your learning and send you new lessons. It's free.</p>
+<label>Full name<input name="name" autocomplete="name" required></label>
+<label>Email<input name="email" type="email" autocomplete="email" required></label>
+<div class="two">
+<label>Country <small>(optional)</small><input name="country" autocomplete="country-name"></label>
+<label>Phone / WhatsApp <small>(optional)</small><input name="phone" type="tel" autocomplete="tel"></label>
+</div>
+<p class="signup-error" role="alert" hidden>Please write your name and a correct email.</p>
+<button class="btn btn-amber" type="submit" value="join">Start learning</button>
+<button class="skip-link" type="button" data-skip>Maybe later</button>
+</form>
+</dialog>

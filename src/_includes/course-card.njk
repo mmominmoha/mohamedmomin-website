@@ -1,0 +1,8 @@
+<a class="card" href="/learn/{{ c.slug }}/">
+{% if c.image %}<img class="thumb" src="{{ c.image }}" alt="" loading="lazy">{% else %}<div class="thumb cover" style="background:{{ c.cover.bg }};color:{{ c.cover.fg }}">{{ c.cover.text }}</div>{% endif %}
+<div class="body">
+<h3>{{ c.title }}</h3>
+<p>{{ c.language }} · {{ c.lessons.length }} lessons</p>
+{% if full %}<p>{{ c.summary }}</p><span class="go">Start the course →</span>{% endif %}
+</div>
+</a>

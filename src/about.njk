@@ -1,0 +1,21 @@
+---
+layout: base.njk
+title: About
+permalink: /about/
+---
+{% set kicker = "About" %}{% set heading = site.fullName %}{% set lead = site.tagline + ", based in " + site.location + "." %}
+{% include "hero.njk" %}
+<section class="section"><div class="wrap split">
+<img class="rounded" src="/images/me_4.jpg" alt="{{ site.name }} at a meeting" style="aspect-ratio:4/3;max-width:520px">
+<div class="prose">
+<h2 class="h2" style="margin-bottom:20px">My story</h2>
+<p>Mohamed Momin is a Somali banking professional, researcher and trainer living in Mogadishu. His day-to-day work sits in marketing and customer communication in Islamic banking, where he turns products and policies into messages people understand.</p>
+<p>Alongside banking he writes research on banking services, Islamic finance, and media in Somalia, and he teaches Microsoft Excel in the Somali language through a free step-by-step YouTube course.</p>
+<p class="quote">"{{ site.motto }}"</p>
+</div>
+</div></section>
+<section class="section" style="padding-top:0"><div class="wrap">
+<h2 class="h2" style="margin-bottom:24px">What I do</h2>
+<div class="grid" style="--min:240px">{% for s in services %}<div class="card"><div class="body"><h3>{{ s.title }}</h3><p>{{ s.text }}</p></div></div>{% endfor %}</div>
+<div class="btns" style="margin-top:36px"><a class="btn btn-navy" href="/portfolio/">See my portfolio</a><a class="btn btn-line" href="/contact/">Get in touch</a></div>
+</div></section>

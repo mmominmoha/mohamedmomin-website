@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Research studies",
+    "tag": "Research",
+    "cover": "Banking service quality · Media and peacebuilding · Youth and social media · Urban sanitation",
+    "text": "Studies on banking services and young customers, media and peacebuilding, social media and youth identity, and urban sanitation and public health.",
+    "featured": true
+  },
+  {
+    "title": "Somali Banking & Finance Conference 2026",
+    "tag": "Event",
+    "image": "/images/event_sbfc_2026_1.jpg",
+    "gallery": [
+      "/images/event_sbfc_2026_2.jpg",
+      "/images/event_sbfc_2026_3.jpg",
+      "/images/event_sbfc_2026_4.jpg",
+      "/images/event_sbfc_2026_5.jpg",
+      "/images/event_sbfc_2026_6.jpg",
+      "/images/event_sbfc_2026_7.jpg",
+      "/images/event_sbfc_2026_8.jpg"
+    ],
+    "text": "Somali Banking and Finance Conference and Trade Show 2026.",
+    "link": "https://www.youtube.com/watch?v=HE1Z0LIXfj0",
+    "linkText": "Watch the video",
+    "featured": true
+  },
+  {
+    "title": "IndustryTalk: The Future of Higher Education in Somalia",
+    "tag": "Event",
+    "image": "/images/event_industrytalk_higher_education_1.jpg",
+    "gallery": [
+      "/images/event_industrytalk_higher_education_2.jpg"
+    ],
+    "text": "An IndustryTalk event on the future of higher education in Somalia, Amara Hotel, Mogadishu, 25 November 2026.",
+    "featured": true
+  },
+  {
+    "title": "\"Money Mindset\" series",
+    "tag": "Design · Marketing",
+    "image": "/images/design_money_mindset_2.jpg",
+    "gallery": [
+      "/images/design_money_mindset_1.jpg",
+      "/images/design_money_mindset_3.jpg",
+      "/images/design_money_mindset_4.jpg",
+      "/images/design_money_mindset_5.jpg"
+    ],
+    "text": "A social media design series on money and personal finance."
+  },
+  {
+    "title": "Writing",
+    "tag": "Writing",
+    "cover": "Beyond Financial Inclusion: Turning Somalia's Money into Production",
+    "text": "Articles on Substack and LinkedIn about banking, finance and learning.",
+    "link": "/blog/",
+    "linkText": "Read the blog"
+  }
+]

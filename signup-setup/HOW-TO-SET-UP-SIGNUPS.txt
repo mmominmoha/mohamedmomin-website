@@ -1,0 +1,42 @@
+SEE WHO SIGNS UP FOR YOUR COURSES (one-time setup, about 10 minutes)
+====================================================================
+When a learner opens a course, a box asks for their name and email.
+These steps send each sign-up into a Google Sheet that only you can see. Free.
+
+1. Go to sheets.google.com and create a new blank sheet.
+   Name it: Website Learners
+
+2. In the sheet, click  Extensions  >  Apps Script.
+
+3. Delete everything in the code box. Open the file "Code.gs" (in this folder)
+   with Notepad, copy all of it, and paste it into the code box.
+   Click the Save icon (disk).
+
+4. Click the blue  Deploy  button  >  New deployment.
+   - Click the gear icon next to "Select type" and choose  Web app.
+   - Description: Learner sign-ups
+   - Execute as:  Me
+   - Who has access:  Anyone
+   Click  Deploy.
+
+5. Google asks for permission. Click  Authorize access, choose your account.
+   If you see "Google hasn't verified this app", click  Advanced  >
+   Go to (project name)  >  Allow.  (This is your own script, so it's safe.)
+
+6. Copy the "Web app URL". It looks like:
+   https://script.google.com/macros/s/AKfy..../exec
+
+7. Open  src/_data/site.json  (on GitHub: click it, then the pencil).
+   Find the line   "signupUrl": "",
+   and paste your URL between the quotes:
+   "signupUrl": "https://script.google.com/macros/s/AKfy..../exec",
+   Commit the change.
+
+8. Test: open a course on your live site, fill in the box with your own name,
+   then look at your Google Sheet. A new row appears within a few seconds.
+
+Good to know
+- Each person is asked only once on their phone or computer.
+- "Maybe later" lets them watch now; the box comes back next visit.
+- If you ever change the script, use Deploy > Manage deployments > Edit >
+  Version: New version, so the same URL keeps working.

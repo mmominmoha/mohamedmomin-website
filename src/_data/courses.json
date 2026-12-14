@@ -1,0 +1,551 @@
+[
+  {
+    "slug": "excel",
+    "title": "Microsoft Excel Af-Soomaali",
+    "language": "Somali",
+    "level": "Beginner to advanced",
+    "image": "/images/excel_course_lesson49_thumbnail.jpg",
+    "cover": null,
+    "summary": "From your first workbook to formulas, formatting, tables and charts. Each lesson has a practice file.",
+    "fullVideo": "Iu1d5DNTa_o",
+    "lessons": [
+      {
+        "title": "Hordhac: Introduction and history",
+        "youtube": "UQvqgO9RNqg",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 1",
+        "youtube": "YD1063yVxYY",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 2: Save, Undo & Redo",
+        "youtube": "VNWIDziqtkQ",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 3: Workbook and Worksheet",
+        "youtube": "zlOnklQR-vQ",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 4",
+        "youtube": "EVhTjn35SbI",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 5",
+        "youtube": "ZX0yFx9QTJw",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 7: Navigation Tools",
+        "youtube": "eEJGJb0lzzw",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 11: AutoFill",
+        "youtube": "oqTM1ajPglM",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 12: Dates and Times",
+        "youtube": "zmPn9zwwgPQ",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 13",
+        "youtube": "N3z4Kgs3MmY",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 14: Comments",
+        "youtube": "4oZ01b9POVU",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 15: Save and Save As",
+        "youtube": "4J9QyVs4Q3I",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 16: Basic Formula for Calculations",
+        "youtube": "Am9OUFb8Lgs",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 17: Basic Formula Function",
+        "youtube": "Pqa8w0z5h8Q",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 18: Duplicating Formulas",
+        "youtube": "Du9RRMLeeWs",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 19: Year to Date Calculation",
+        "youtube": "UVRA6EuqnyM",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 20: Percentage Formula",
+        "youtube": "SKVBgN5fmbI",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 21: Relative, Absolute & Mixed Reference",
+        "youtube": "Ch4dtfDQjpg",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 22: SUM and AVERAGE",
+        "youtube": "fQfnqcACWhE",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 23: Common Functions",
+        "youtube": "Fte79hNk5b0",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 24: Font Styles and Effects",
+        "youtube": "utD2sFhB07c",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 25: Row Height and Column Width",
+        "youtube": "Ciozr1d5SJI",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 26: Alignment and Wrap Text",
+        "youtube": "5t0Xu1RADU8",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 27: Borders",
+        "youtube": "BL1wPnGXzOc",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 28: Numeric and Special Formatting",
+        "youtube": "Y5Lgfbxnf0M",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 29: Numbers and Dates",
+        "youtube": "kgKypc5VGvs",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 30: Conditional Formatting",
+        "youtube": "LuT_RtffcBg",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 31: Tables",
+        "youtube": "6suzt5AxyNg",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 32: Slicer",
+        "youtube": "eCLFd9VMj1k",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 33: Working with Shapes",
+        "youtube": "IPvX_bntoY0",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 34: Inserting and Working with Pictures",
+        "youtube": "Dr7N8LncMW0",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 36: Editing Rows and Columns",
+        "youtube": "c1XRL01Dku8",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 37: Hiding and Unhiding Rows and Columns",
+        "youtube": "dXKlEly3tLM",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 38: Finding and Replacing Data",
+        "youtube": "IDyjLqtAR2k",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 38: Moving and Copying Data",
+        "youtube": "yPYd_X_AExs",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 40: Printing Area and Titles",
+        "youtube": "Hc-iurkNrL8",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 41: Page Layout",
+        "youtube": "5oZYpiXl0_4",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 42: Page Break",
+        "youtube": "UJt1CWPJGo0",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 43: Page Setup and Printing Controls",
+        "youtube": "D11ijulzgIw",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 44: Chart",
+        "youtube": "kCrJALZS8vg",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 45: Charts",
+        "youtube": "wX617uLcbQQ",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 46: Chart Formatting",
+        "youtube": "Ln2LQvGUBHw",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 47: Axes and Titles",
+        "youtube": "aQcbvvfH1B0",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 48: Chart Elements",
+        "youtube": "cEU7HaHQzSc",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Casharka 49: In-Cell Charts (Data Bars iyo REPT)",
+        "youtube": "WpIQ81Bq9Sw",
+        "notes": "",
+        "practiceFile": ""
+      }
+    ]
+  },
+  {
+    "slug": "research-methods",
+    "title": "Research Methods",
+    "language": "Somali and English",
+    "level": "Students and researchers",
+    "image": null,
+    "cover": {
+      "bg": "#0B1F3A",
+      "fg": "#E8A33D",
+      "text": "Cilmi-baaris"
+    },
+    "summary": "What research is, its types and purpose, research design, and how to write a proposal and methodology.",
+    "lessons": [
+      {
+        "title": "Waa Maxay Cilmi-baaris?",
+        "youtube": "Pjn1QfJoFZA",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Fahamka Cilmi-baarista",
+        "youtube": "X2K18vX1YTg",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Ujeeddada Cilmi baarista",
+        "youtube": "zFg7zCaaZD8",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Noocyada Cilmi-baarista",
+        "youtube": "ZFUgrfy-NCE",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Cilmi baarista Sharaxeed (Descriptive Research)",
+        "youtube": "4sQFuvyFQjA",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Cilmi-baarista Falanqaynta (Analytical Research)",
+        "youtube": "xDM4Caciqd8",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Cilmi-baarista Tijaabada (Experimental Research)",
+        "youtube": "X6LWVLK59Zw",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Cilmi-baarista Kiiska (Case Study Research)",
+        "youtube": "Cy20XHDoT54",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Astaamaha Cilmi baaris Tayo Leh",
+        "youtube": "McoaOfjcbuU",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Heerarka Cilmi baarista ee Akadeemiga ah",
+        "youtube": "fJcf5Q_r_2s",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Naqshadeynta Cilmi baarista",
+        "youtube": "xpmsGsRx-bs",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Sida Loo Qoro Soo jeedinta Cilmi baarista",
+        "youtube": "lDzzn2eiaU0",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Components of Research Title",
+        "youtube": "Ggp3jSexBlI",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Content of Research Methodology",
+        "youtube": "jBrje1zBhbI",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Research Methodology Guide",
+        "youtube": "wtJLkUxCtj4",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Difference between research proposal and research dissertation",
+        "youtube": "_6Lma-2Q2BU",
+        "notes": "",
+        "practiceFile": ""
+      }
+    ]
+  },
+  {
+    "slug": "thesis-formatting",
+    "title": "Thesis Management and Editing",
+    "language": "English",
+    "level": "Students",
+    "image": null,
+    "cover": {
+      "bg": "#1E3460",
+      "fg": "#FFFFFF",
+      "text": "Thesis Editing"
+    },
+    "summary": "Headings, margins, section breaks, references, table of contents and lists of tables and figures.",
+    "lessons": [
+      {
+        "title": "Lecture 1: Introduction to the course",
+        "youtube": "hYupgCgJ2PE",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Lecture 2: Collecting the Chapters",
+        "youtube": "_Ai3Gp7tSA0",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Lecture 3: Arranging the Chapters",
+        "youtube": "InymN5kOD1g",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Lecture 4: Heading Creation",
+        "youtube": "hi6k93WLibo",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Lecture 5: Editing the Text",
+        "youtube": "421wmHTR214",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Lecture 6: Margins",
+        "youtube": "kZpXRm-APMU",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Lecture 7: Section Breaks and Page Breaks",
+        "youtube": "c64l0XQbPLc",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Lecture 8: Reference",
+        "youtube": "JyN-fgIcLic",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Lecture 9: Table of Content",
+        "youtube": "zd3nc3nkKE4",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Lecture 10: List of Tables",
+        "youtube": "NqQ1eNZ1gRQ",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Lecture 11: List of Figures",
+        "youtube": "Fq3pf1RBr6I",
+        "notes": "",
+        "practiceFile": ""
+      }
+    ]
+  },
+  {
+    "slug": "banking-finance",
+    "title": "Banking, Finance & Business",
+    "language": "Somali",
+    "level": "Everyone",
+    "image": null,
+    "cover": {
+      "bg": "#E8A33D",
+      "fg": "#0B1F3A",
+      "text": "Bangiga & Maaliyadda"
+    },
+    "summary": "Islamic banking, mobile money, FinTech, small businesses in Mogadishu and the 7Ps of marketing.",
+    "lessons": [
+      {
+        "title": "Ganacsigaaga ma ogtahay inuu faa'iido sameynayo…mise waxaad kaliya rajeyneysaa inuu socdo?",
+        "youtube": "GwZgoxSXPTg",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Islamic Banking ma Kobcisaa Dhaqaalaha?",
+        "youtube": "70NSiPB1ZS0",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "80% ganacsiyada yaryar ee Muqdisho ma gaaraan 5 sano…",
+        "youtube": "sUNzlnzKSWo",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Sidee Electronic Banking u saameeyaa ganacsiyada yaryar ee Muqdisho?",
+        "youtube": "-pMmY-ugAyk",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "FinTech iyo Mobile Banking ma beddeli karaan mustaqbalka Maaliyadda Islaamiga ah ee Soomaaliya?",
+        "youtube": "Te2cQEQUYOo",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "FinTech & SMEs – Mogadishu",
+        "youtube": "UwMX06YcMVg",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Maxaa dhab ahaantii saameeya doorashada bangiga ee macaamiisha Muqdisho?",
+        "youtube": "hUTiXGPQA-Q",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Mobile Money",
+        "youtube": "S347YMbZDeU",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "Digital Banking ma kordhiyaa waxqabadka bangiyada Soomaaliya?",
+        "youtube": "r7Y3lfHVPQg",
+        "notes": "",
+        "practiceFile": ""
+      },
+      {
+        "title": "7Ps of Marketing",
+        "youtube": "gdDbSzN8JIw",
+        "notes": "",
+        "practiceFile": ""
+      }
+    ]
+  }
+]
