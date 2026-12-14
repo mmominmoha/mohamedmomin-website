@@ -1,6 +1,6 @@
 /* Learn pages: sign-up box, video player without leaving the site, lesson progress. */
 (function () {
-  var LEARNER = 'mm_learner', SKIP = 'mm_signup_later', DONE = 'mm_done';
+  var LEARNER = 'mm_learner', DONE = 'mm_done';
   function get(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }
   function set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 
@@ -13,14 +13,15 @@
   }
   paintDone();
 
-  /* ---- sign-up (gentle: asked once per device, can skip for now) ---- */
-  var dlg = document.getElementById('signup');
-  if (dlg && !get(LEARNER, null) && !sessionStorage.getItem(SKIP) && dlg.showModal) {
+  /* ---- sign-up (required: learners register once per device before watching) ---- */
+  var dlg = document.getElementById('signup'), registered = !!get(LEARNER, null), onRegistered = [];
+  function whenRegistered(fn) { if (registered) fn(); else onRegistered.push(fn); }
+  if (dlg && !registered && dlg.showModal) {
     var form = document.getElementById('signup-form'), err = dlg.querySelector('.signup-error');
     dlg.showModal();
-    dlg.querySelector('[data-skip]').addEventListener('click', function () {
-      sessionStorage.setItem(SKIP, '1'); dlg.close();
-    });
+    // The box cannot be closed (Esc or back) until the learner registers.
+    dlg.addEventListener('cancel', function (ev) { ev.preventDefault(); });
+    dlg.addEventListener('close', function () { if (!registered) dlg.showModal(); });
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
       var f = new FormData(form), name = (f.get('name') || '').trim(), email = (f.get('email') || '').trim(),
@@ -35,8 +36,12 @@
       if (dlg.dataset.url) {
         fetch(dlg.dataset.url, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(data) }).catch(function () {});
       }
+      registered = true;
       dlg.close();
+      onRegistered.forEach(function (fn) { fn(); });
     });
+  } else {
+    registered = true;
   }
 
   /* ---- video player ---- */
@@ -60,7 +65,10 @@
       events: { onStateChange: function (e) { if (e.data === YT.PlayerState.ENDED) finished(); } }
     });
   };
-  var s = document.createElement('script');
-  s.src = 'https://www.youtube.com/iframe_api';
-  document.head.appendChild(s);
+  // The video loads only after the learner has registered.
+  whenRegistered(function () {
+    var s = document.createElement('script');
+    s.src = 'https://www.youtube.com/iframe_api';
+    document.head.appendChild(s);
+  });
 })();
