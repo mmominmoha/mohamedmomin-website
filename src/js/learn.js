@@ -23,10 +23,13 @@
     });
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
-      var f = new FormData(form), name = (f.get('name') || '').trim(), email = (f.get('email') || '').trim();
-      if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.hidden = false; return; }
-      var data = { name: name, email: email, country: (f.get('country') || '').trim(),
-        phone: (f.get('phone') || '').trim(), course: dlg.dataset.course, page: location.pathname,
+      var f = new FormData(form), name = (f.get('name') || '').trim(), email = (f.get('email') || '').trim(),
+        country = (f.get('country') || '').trim(), phone = (f.get('phone') || '').trim();
+      var digits = phone.replace(/\D/g, '');
+      if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !country ||
+          !/^\+?[0-9 ()\-]+$/.test(phone) || digits.length < 7 || digits.length > 15) { err.hidden = false; return; }
+      var data = { name: name, email: email, country: country,
+        phone: phone, course: dlg.dataset.course, page: location.pathname,
         date: new Date().toISOString() };
       set(LEARNER, data);
       if (dlg.dataset.url) {

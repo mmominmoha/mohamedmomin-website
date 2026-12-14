@@ -6,10 +6,10 @@
 <label>Full name<input name="name" autocomplete="name" required></label>
 <label>Email<input name="email" type="email" autocomplete="email" required></label>
 <div class="two">
-<label>Country <small>(optional)</small><input name="country" autocomplete="country-name"></label>
-<label>Phone / WhatsApp <small>(optional)</small><input name="phone" type="tel" autocomplete="tel"></label>
+<label>Country<input name="country" autocomplete="country-name" required></label>
+<label>Phone / WhatsApp<input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+252 61 234 5678" pattern="\+?[0-9 \(\)\-]{7,20}" required></label>
 </div>
-<p class="signup-error" role="alert" hidden>Please write your name and a correct email.</p>
+<p class="signup-error" role="alert" hidden>Please fill in all boxes: your name, a correct email, your country and your WhatsApp number.</p>
 <button class="btn btn-amber" type="submit" value="join">Start learning</button>
 <button class="skip-link" type="button" data-skip>Maybe later</button>
 </form>
