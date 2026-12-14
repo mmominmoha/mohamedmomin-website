@@ -157,3 +157,19 @@ details summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--amber-
 .signup .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
 .signup .btn{border:0;width:100%;margin-top:6px}
 .signup-error{margin:0;color:#B3261E;font-size:14px}
+
+/* phones: video first (lesson list below), compact sign-up box, one-line menu */
+@media (max-width: 760px){
+  .course-layout{gap:24px}
+  .course-layout>.main{order:-1;flex-basis:100%}
+  .course-layout>aside{max-height:420px}
+  .signup form{padding:22px 20px;gap:10px}
+  .signup form>img{display:none}
+  .signup h2{font-size:22px}
+  .signup input{padding:10px 12px;font-size:16px}
+  .site-header .wrap{gap:10px}
+  .nav{gap:4px 14px;font-size:14px}
+}
+@media (max-width: 400px){ .nav{gap:4px 11px;font-size:13.5px} }
+.signup{max-height:calc(100dvh - 24px);overflow-y:auto}
+@media (max-width: 360px){ .site-header .wrap{padding-left:16px;padding-right:16px} .nav{gap:4px 9px;font-size:12.5px} }
