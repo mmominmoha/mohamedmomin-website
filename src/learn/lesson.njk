@@ -4,6 +4,7 @@ pagination:
   data: allLessons
   size: 1
   alias: l
+  addAllPagesToCollections: true
 permalink: "/learn/{{ l.course.slug }}/{{ l.number }}/"
 eleventyComputed:
   title: "{{ l.title }} | {{ l.course.title }}"
