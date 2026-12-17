@@ -47,5 +47,7 @@
       "icon": "facebook"
     }
   ],
-  "signupUrl": "https://script.google.com/macros/s/AKfycbyZQjjn2n5zQOuavZUFBGMuOEa-nVZ-oAqrME6OKzm3F7tEI9FDqsgMyBfjtB_-riKI/exec"
+  "signupUrl": "https://script.google.com/macros/s/AKfycbyZQjjn2n5zQOuavZUFBGMuOEa-nVZ-oAqrME6OKzm3F7tEI9FDqsgMyBfjtB_-riKI/exec",
+  "gaId": "",
+  "googleVerification": ""
 }

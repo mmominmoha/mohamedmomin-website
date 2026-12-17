@@ -2,6 +2,7 @@
 (function () {
   var LEARNER = 'mm_learner', DONE = 'mm_done';
   function get(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }
+  function track(name, params) { if (typeof window.gtag === 'function') window.gtag('event', name, params || {}); }
   function set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 
   /* ---- progress ticks ---- */
@@ -36,6 +37,7 @@
       if (dlg.dataset.url) {
         fetch(dlg.dataset.url, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(data) }).catch(function () {});
       }
+      track('sign_up', { method: 'learn_form', course: dlg.dataset.course || '' });
       registered = true;
       dlg.close();
       onRegistered.forEach(function (fn) { fn(); });
@@ -47,8 +49,9 @@
   /* ---- video player ---- */
   var box = document.getElementById('lesson-video');
   if (!box) return;
-  var endScreen = box.querySelector('.video-end'), player;
+  var endScreen = box.querySelector('.video-end'), player, started = false;
   function finished() {
+    track('lesson_complete', { lesson: box.dataset.key, page: location.pathname });
     done[box.dataset.key] = true; set(DONE, done); paintDone();
     endScreen.hidden = false;
   }
@@ -62,7 +65,10 @@
       host: 'https://www.youtube-nocookie.com',
       videoId: box.dataset.yt,
       playerVars: vars,
-      events: { onStateChange: function (e) { if (e.data === YT.PlayerState.ENDED) finished(); } }
+      events: { onStateChange: function (e) {
+        if (e.data === YT.PlayerState.PLAYING && !started) { started = true; track('lesson_start', { lesson: box.dataset.key, page: location.pathname }); }
+        if (e.data === YT.PlayerState.ENDED) finished();
+      } }
     });
   };
   // The video loads only after the learner has registered.
